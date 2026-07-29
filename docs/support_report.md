@@ -3,8 +3,8 @@ title: "Reporting Issues"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/support_report.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Reporting Issues
@@ -31,4 +31,5 @@ Veeam Agent will automatically collect logs from your computer (without addition
 
 ![Reporting Issues](images/ep_report_issues.webp "Report Issue")
 
+Page updated 2026-07-29
 
