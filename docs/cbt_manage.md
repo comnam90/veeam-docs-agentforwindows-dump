@@ -3,8 +3,8 @@ title: "Managing Veeam CBT Driver"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/cbt_manage.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Managing Veeam CBT Driver
@@ -19,4 +19,5 @@ You can perform the following operations with the Veeam CBT driver in Veeam Agen
 * [Remove the Veeam CBT driver with Veeam Recovery Media](cbt_remove_media.md).
 * [Reset the Veeam CBT driver](cbt_reset.md).
 
+Page updated 2026-07-29
 
