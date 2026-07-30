@@ -3,8 +3,8 @@ title: "Restoring Veeam Agent Backup to Nutanix VM"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_instant_restore_nutanix.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Restoring Veeam Agent Backup to Nutanix VM
@@ -22,4 +22,5 @@ The procedure of restore from a Veeam Agent backup to Nutanix AHV does not diffe
 
 [![Restore Veeam Agent Backup to Nutanix VM](images/agent_restore_nutanix.webp)](images/agent_restore_nutanix.webp "Restore Veeam Agent Backup to Nutanix VM")
 
+Page updated 2026-07-29
 
