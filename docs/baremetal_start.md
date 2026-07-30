@@ -3,8 +3,8 @@ title: "Step 12. Start Restore Process"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/baremetal_start.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 12. Start Restore Process
@@ -17,4 +17,5 @@ At the Summary step of the wizard, finalize the recovery process.
 
 ![Step 12. Start Restore Process](images/ep_baremetal_ready.webp "Review Recovery Settings")
 
+Page updated 2026-07-29
 
