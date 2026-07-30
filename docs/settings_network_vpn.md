@@ -3,8 +3,8 @@ title: "Disabling Backup over VPN Connections"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_network_vpn.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Disabling Backup over VPN Connections
@@ -33,4 +33,5 @@ Keep in mind that Veeam Agent detects VPN connections created with Microsoft Win
 
 ![Disabling Backup over VPN Connections](images/vpn.webp "Restrict Backup over VPN Connections")
 
+Page updated 2026-07-29
 
