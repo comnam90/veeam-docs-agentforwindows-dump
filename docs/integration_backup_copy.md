@@ -3,8 +3,8 @@ title: "Performing Backup Copy for Veeam Agent Backups"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_backup_copy.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Performing Backup Copy for Veeam Agent Backups
@@ -21,14 +21,6 @@ Considerations and Limitations for Copying Failover Cluster Backups
 When you copy failover cluster backups, consider the following:
 
 * The backup copy job creates a single backup copy file for each failover cluster.
-* When you copy Veeam Agent backup jobs that process failover clusters with shared disks, the network traffic is higher compared to the traffic sent when Veeam Agent backup jobs run. This happens because Veeam Agent backup copy jobs send data as it is stored in the storage — each node with the cloned data — unlike Veeam Agent backup jobs that send data of shared disks only with the owner node and then, within the target storage, clone this data to other nodes.
-
-* Data deduplication is not available when you copy Veeam Agent backup jobs that process failover clusters with shared disks to an object storage repository.
-
-|  |
-| --- |
-| IMPORTANT |
-| In this case, you may require additional free space on the target location, because Veeam Backup & Replication creates in the target location as many copies of the cluster shared disks as there are nodes in the cluster. |
 
 Restoring Data from Copies of Veeam Agent Backups
 
@@ -49,4 +41,5 @@ To do this:
 
 ![Performing Backup Copy for Veeam Agent Backups](images/backup_copy_restore.webp "Restore Data from Copies of Veeam Agent Backups")
 
+Page updated 2026-07-22
 
