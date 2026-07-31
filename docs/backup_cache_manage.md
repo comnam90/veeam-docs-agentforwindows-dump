@@ -3,8 +3,8 @@ title: "Managing Backup Cache"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_cache_manage.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Managing Backup Cache
@@ -20,4 +20,5 @@ Related Topics
 
 [Backup Cache](backup_cache.md)
 
+Page updated 2026-07-29
 
