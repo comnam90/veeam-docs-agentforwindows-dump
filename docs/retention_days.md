@@ -3,14 +3,14 @@ title: "General Short-term Retention Policy"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/retention_days.html"
-last_updated: "10/29/2025"
-product_version: "13.0.1.1009"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # General Short-term Retention Policy
 
 
-Veeam Agent for Microsoft Windows retains the number of latest restore points for the number of days defined by the user. The maximum retention period is limited to 730 days. During every backup job session, Veeam Agent for Microsoft Windows checks if there is any obsolete restore point in the backup chain. If some restore point is obsolete, it is removed from the chain.
+Veeam Agent for Microsoft Windows retains the number of latest restore points for the number of days defined by the user. The maximum retention period is 9999 days. During every backup job session, Veeam Agent for Microsoft Windows checks if there is any obsolete restore point in the backup chain. If some restore point is obsolete, it is removed from the chain.
 
 Veeam Agent for Microsoft Windows takes into account not calendar days but days on which backup files were successfully created. Veeam Agent ignores restore points created on the day when the retention policy is applied. In fact, Veeam Agent keeps restore points for the <N> + 1 days, where <N> is the number of days that you specified in the backup job settings.
 
@@ -45,4 +45,5 @@ If the backup chain contains several obsolete restore points, the rebuild proced
 
 ![General Short-term Retention Policy](images/endpoint_backup_chain_retention_several.webp "Retention Policy for Case with Several Obsolete Restore Points")
 
+Page updated 2026-06-26
 
