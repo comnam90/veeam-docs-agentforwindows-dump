@@ -3,8 +3,8 @@ title: "Object Storage Settings"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/baremetal_object_storage.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Object Storage Settings
@@ -23,4 +23,5 @@ Specify settings for the object storage:
 
 ![Object Storage Settings](images/ep_baremetal_object_storage.webp "Select Object Storage Type")
 
+Page updated 2026-07-29
 
