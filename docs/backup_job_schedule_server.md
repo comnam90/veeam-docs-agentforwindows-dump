@@ -3,8 +3,8 @@ title: "Scheduling Settings in Server Edition"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_job_schedule_server.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Scheduling Settings in Server Edition
@@ -44,4 +44,5 @@ For example, you have configured a job to run with a 2-hour interval and defined
 
 ![Scheduling Settings in Server Edition](images/ep_backup_job_schedule_new.webp "Schedule Settings in Server Edition")
 
+Page updated 2026-07-29
 
