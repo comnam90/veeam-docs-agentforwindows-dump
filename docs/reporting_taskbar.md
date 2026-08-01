@@ -3,8 +3,8 @@ title: "Monitoring Backup Process in Taskbar Button"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/reporting_taskbar.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Monitoring Backup Process in Taskbar Button
@@ -14,4 +14,5 @@ You can monitor the backup process with the Veeam Agent taskbar button. Veeam Ag
 
 ![Monitoring Backup Process in Taskbar Button](images/ep_button.webp "Taskbar Button")
 
+Page updated 2026-07-29
 
