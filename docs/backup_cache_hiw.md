@@ -3,8 +3,8 @@ title: "How Backup Cache Works"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_cache_hiw.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # How Backup Cache Works
@@ -46,4 +46,5 @@ Until all restore points are uploaded from the backup cache to the target locati
 
 ![How Backup Cache Works](images/backup_cache_3.webp "Backup Cache Creation Process")
 
+Page updated 2026-07-29
 
