@@ -3,8 +3,8 @@ title: "Disabling Control Panel Notifications"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_disable_notifications.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Disabling Control Panel Notifications
@@ -22,4 +22,5 @@ To disable notifications:
 
 ![Disabling Control Panel Notifications](images/ep_disable_notifications.webp "Disable Control Panel Notifications")
 
+Page updated 2026-07-29
 
