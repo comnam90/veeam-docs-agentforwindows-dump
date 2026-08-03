@@ -3,8 +3,8 @@ title: "Closing Veeam Backup Browser"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/files_restore_close.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Closing Veeam Backup Browser
@@ -22,4 +22,5 @@ After the warning is displayed, you can perform one of the following actions:
 
 [![Close Veeam Backup Browser](images/backup_browser_timeout.webp)](images/backup_browser_timeout.webp "Close Veeam Backup Browser")
 
+Page updated 2026-07-29
 
