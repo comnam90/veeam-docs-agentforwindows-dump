@@ -3,8 +3,8 @@ title: "Reporting"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/reporting.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Reporting
@@ -19,4 +19,5 @@ Veeam Agent for Microsoft Windows provides several ways to get information about
 * [You can get information about Veeam Agent for Microsoft Windows events using Windows Notification Center](viewing_events_desktop.md).
 * [You can get information about performed backups in email reports](reporting_email.md).
 
+Page updated 2026-07-29
 
