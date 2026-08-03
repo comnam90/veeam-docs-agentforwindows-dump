@@ -3,8 +3,8 @@ title: "How to Back Up Microsoft SQL Server"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/howto_sql_backup.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # How to Back Up Microsoft SQL Server
@@ -76,4 +76,5 @@ To configure the backup job:
 
 1. Click Apply, then click Finish.
 
+Page updated 2026-07-29
 
