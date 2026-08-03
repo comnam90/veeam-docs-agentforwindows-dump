@@ -3,8 +3,8 @@ title: "Backup on Specific Events"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/scheduled_backup_events.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Backup on Specific Events
@@ -32,4 +32,5 @@ Veeam Agent will launch the backup job at the end of the working day, when you l
 
 If you lock your computer later than at 10:00 PM, Veeam Agent will perform backup in the following order. At 10:00 PM, Veeam Agent will launch the backup job upon the daily schedule. If the time interval between the scheduled backup and computer lock is greater than 2 hours, Veeam Agent will additionally perform backup at computer lock. If the time interval between the scheduled backup and computer lock is not greater than 2 hours, Veeam Agent will not perform backup at computer lock.
 
+Page updated 2026-07-29
 
