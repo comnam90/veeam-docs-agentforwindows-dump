@@ -3,8 +3,8 @@ title: "Performing Ad-Hoc Backups"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/performing_adhoc_backups.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Performing Ad-Hoc Backups
@@ -17,4 +17,5 @@ In addition to running scheduled backups, you can create ad-hoc backups of your 
 * [Standalone full backup](backup_standalone_full.md)
 * [Backup to another location](backup_standalone_full_location.md)
 
+Page updated 2026-07-29
 
