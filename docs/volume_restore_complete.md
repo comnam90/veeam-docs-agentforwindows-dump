@@ -3,8 +3,8 @@ title: "Step 9. Complete Restore Process"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/volume_restore_complete.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 9. Complete Restore Process
@@ -17,4 +17,5 @@ At the Summary step of the wizard, complete the procedure of volume-level restor
 
 ![Step 9. Complete Restore Process](images/ep_volume_restore_summary.webp "Review Restore Settings")
 
+Page updated 2026-08-04
 
