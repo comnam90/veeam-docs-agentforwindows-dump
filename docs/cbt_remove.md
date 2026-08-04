@@ -3,8 +3,8 @@ title: "Removing Veeam CBT Driver"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/cbt_remove.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Removing Veeam CBT Driver
@@ -26,4 +26,5 @@ To remove the Veeam CBT driver:
 
 ![Removing Veeam CBT Driver](images/cbt_remove.webp "Reboot Computer After CBT Driver Removal")
 
+Page updated 2026-08-04
 
