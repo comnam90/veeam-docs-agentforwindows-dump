@@ -3,8 +3,8 @@ title: "Missed Backup Schedule"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/scheduled_backup_missed.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Missed Backup Schedule
@@ -16,4 +16,10 @@ For example, you have configured the backup job to run daily at 10:00 PM. At 9:5
 
 Additionally, you can instruct Veeam Agent to resume missed daily backup. If the computer is powered off at the time when the scheduled backup job must start, and you power on the computer later, Veeam Agent will not wait for the next scheduled backup. Instead, Veeam Agent will start the backup job right after the computer is powered on to ensure no necessary data is lost because of the missed backup.
 
+|  |
+| --- |
+| NOTE |
+| If your computer was in Modern Standby when a scheduled backup was missed, expect a delay of several minutes after the computer resumes before the missed backup starts. Veeam Agent for Microsoft Windows needs this time to confirm the computer has fully exited Modern Standby. |
+
+Page updated 2026-08-04
 

@@ -3,8 +3,8 @@ title: "Backup Cache"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_cache.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Backup Cache
@@ -35,4 +35,5 @@ Related Tasks
 * [Creating Backup Jobs](backup_job_create.md)
 * [Managing Backup Cache](backup_cache_manage.md)
 
+Page updated 2026-08-04
 

@@ -3,8 +3,8 @@ title: "Performing Backup to Another Location"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_standalone_full_location.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Performing Backup to Another Location
@@ -46,4 +46,5 @@ Related Topics
 
 [Standalone Full Backup to Another Location](adhoc_backup_full.md#another_location)
 
+Page updated 2026-08-04
 

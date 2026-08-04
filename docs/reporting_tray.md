@@ -3,8 +3,8 @@ title: "Monitoring Backup State with Tray Agent"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/reporting_tray.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Monitoring Backup State with Tray Agent
@@ -28,4 +28,5 @@ Monitoring Backup State with Tray Agent
 | ![Monitoring Backup State with Tray Agent](images/ep_icon_disconnected.webp "Tray Agent Is Not Connected to Veeam Agent Service") | Grey icon | The tray agent is not connected to the Veeam Agent for Microsoft Windows service. |
 | ![Monitoring Backup State with Tray Agent](images/ep_icon_warning.webp "Veeam Agent Issued a Warning") | Warning sign over the icon | * The backup job has completed with a warning, for example, the target location is running low on space. * [If you have selected a removable storage device as a target destination in the backup job settings] The target removable storage device is not connected to the computer. In this case, Veeam Agent also displays a warning on the notifications bar in the control panel. You can attach the target removable storage device to the computer within 10 minutes, and Veeam Agent will automatically start the scheduled backup job. |
 
+Page updated 2026-08-04
 

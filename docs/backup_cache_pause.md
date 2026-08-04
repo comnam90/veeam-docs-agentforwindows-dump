@@ -3,8 +3,8 @@ title: "Pausing Backup Cache Synchronization"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_cache_pause.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Pausing Backup Cache Synchronization
@@ -34,4 +34,5 @@ To pause backup cache synchronization manually:
 
 ![Pausing Backup Cache Synchronization](images/ep_cache_pause.webp "Pause Backup Cache Synchronization")
 
+Page updated 2026-08-04
 

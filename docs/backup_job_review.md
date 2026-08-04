@@ -3,8 +3,8 @@ title: "Step 12. Review Backup Job Settings"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_job_review.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 12. Review Backup Job Settings
@@ -21,4 +21,5 @@ In addition to backup job settings, Veeam Agent for Microsoft Windows displays a
 
 ![Step 12. Review Backup Job Settings](images/ep_backup_job_summary.webp "Review Backup Job Settings")
 
+Page updated 2026-08-04
 

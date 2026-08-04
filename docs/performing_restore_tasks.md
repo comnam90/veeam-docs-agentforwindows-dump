@@ -3,8 +3,8 @@ title: "Restoring Data from Veeam Agent Backups"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/performing_restore_tasks.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Restoring Data from Veeam Agent Backups
@@ -36,4 +36,5 @@ You can perform the following restore operations:
 
 * [Export restore points of Veeam Agent backups to standalone full backup files](agent_export_backup.md)
 
+Page updated 2026-07-10
 

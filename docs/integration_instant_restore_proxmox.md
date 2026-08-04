@@ -3,8 +3,8 @@ title: "Restoring Veeam Agent Backup to Proxmox VM"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_instant_restore_proxmox.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Restoring Veeam Agent Backup to Proxmox VM
@@ -22,4 +22,5 @@ The procedure of restore to Proxmox VE for a Veeam Agent computer practically do
 
 [![Restore Veeam Agent Backup to Proxmox VE](images/agent_restore_proxmox.webp)](images/agent_restore_proxmox.webp "Restore Veeam Agent Backup to Proxmox VE")
 
+Page updated 2026-07-29
 

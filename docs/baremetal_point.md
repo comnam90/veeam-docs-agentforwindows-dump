@@ -3,8 +3,8 @@ title: "Step 8. Select Restore Point"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/baremetal_point.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 8. Select Restore Point
@@ -18,4 +18,5 @@ Veeam Agent displays only restore points of volume-level backups. For example, i
 
 ![Step 8. Select Restore Point](images/ep_baremetal_point.webp "Select Restore Point")
 
+Page updated 2026-08-04
 

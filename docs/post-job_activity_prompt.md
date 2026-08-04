@@ -3,8 +3,8 @@ title: "Controlling Backup Post-Job Action"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/post-job_activity_prompt.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Controlling Backup Post-Job Action
@@ -27,4 +27,5 @@ If you do not select any option, Veeam Agent will perform the specified action w
 
 ![Controlling Backup Post-Job Action](images/ep_post_activity_prompt.webp "Shut Down Computer or Cancel Post-Job Action")
 
+Page updated 2026-08-04
 
