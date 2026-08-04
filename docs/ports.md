@@ -3,8 +3,8 @@ title: "Ports"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/ports.html"
-last_updated: "6/4/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Ports
@@ -48,7 +48,7 @@ The following table describes network ports that must be opened to ensure proper
 Communication with Veeam Cloud Connect Repositories
 
 | From | To | Protocol | Port | Notes |
-| Veeam Agent computer | Cloud gateway | TCP | 6180+ | Port on the cloud gateway used to transport Veeam Agent data to the Veeam Cloud Connect repository. |
+| Veeam Agent computer | Cloud gateway | TCP | 6180 | Default port on the cloud gateway used to transport Veeam Agent data to the Veeam Cloud Connect repository. |
 | Certificate revocation lists | TCP | 80 or 443 (most popular) | Veeam Agent computer needs access to CRLs (Certificate Revocation Lists) of the CA (Certification Authority) who issued a certificate to the Veeam Cloud Connect service provider.  Generally, information about CRL locations can be found on the CA website. |
 
 Communication with Shared Folder Targets
@@ -97,4 +97,5 @@ Communication Between Veeam Agent Components
 | Protocol | Port | Notes |
 | TCP | 6183, 2500 to 3500 | Ports used locally on the Veeam Agent computer for communication between Veeam Agent components and Veeam Agent for Microsoft Windows Service. |
 
+Page updated 2026-08-04
 
