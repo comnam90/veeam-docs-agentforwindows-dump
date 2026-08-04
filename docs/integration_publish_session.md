@@ -3,8 +3,8 @@ title: "Managing Publishing Disks Session"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_publish_session.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Managing Publishing Disks Session
@@ -36,4 +36,5 @@ To stop a publishing session, do one of the following:
 * Open the Home view. In the inventory pane select Last 24 hours. In the working area, double-click the necessary publishing session and click Cancel restore task in the Restore Session window. Alternatively, you can select the necessary publishing session and click Stop on the ribbon or right-click the session and click Stop.
 * Open the History view. In the inventory pane select Restore. In the working area, select the necessary publishing session and double-click it. In the Restore Session window, click Cancel restore task. Alternatively, you can right-click the publishing session and click Stop session.
 
+Page updated 2026-07-29
 
