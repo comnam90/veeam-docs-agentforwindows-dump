@@ -3,8 +3,8 @@ title: "Creating Incremental Backups"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_incremental.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Creating Incremental Backups
@@ -44,4 +44,5 @@ Related Topics
 
 [Ad-Hoc Incremental Backup](adhoc_backup_incremental.md)
 
+Page updated 2026-08-04
 
