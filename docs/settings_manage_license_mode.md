@@ -3,8 +3,8 @@ title: "Installing License"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_manage_license_mode.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Installing License
@@ -39,4 +39,5 @@ You can change the product edition manually if needed. To learn more, see [Selec
 
 ![Installing License](images/ep_license_install.webp "Install License")
 
+Page updated 2026-08-04
 
