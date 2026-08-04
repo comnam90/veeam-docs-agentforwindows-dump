@@ -3,8 +3,8 @@ title: "Backup to Rotated Drives"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/rotated_drives.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Backup to Rotated Drives
@@ -50,4 +50,5 @@ If you do not register the newly connected drive before the backup job starts, V
 | ![Backup to Rotated Drives](images/icon_note.webp) NOTE |
 | Keep in mind that you cannot target a backup job at a certain set of rotated drives. If the backup job to rotated drive starts, and the drive that was used previously is not connected, Veeam Agent creates a backup file on any registered drive that is currently attached to the Veeam Agent computer. |
 
+Page updated 2026-08-04
 
