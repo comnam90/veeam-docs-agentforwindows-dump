@@ -3,8 +3,8 @@ title: "Throttling Backup Activities"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_resources.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Throttling Backup Activities
@@ -22,4 +22,5 @@ To enable the throttling option for backup activities:
 
 ![Throttling Backup Activities](images/ep_throttle_backup.webp "Throttle Backup Activities")
 
+Page updated 2026-08-04
 
