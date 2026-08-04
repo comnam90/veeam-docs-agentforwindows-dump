@@ -3,8 +3,8 @@ title: "Saving Files to Initial Location"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/files_restore_initial.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Saving Files to Initial Location
@@ -17,4 +17,5 @@ To save restored files or folders to their initial location, right–click the n
 
 [![Save Files to Initial Location](images/ep_flr_save_initial.webp)](images/ep_flr_save_initial.webp "Save Files to Initial Location")
 
+Page updated 2026-08-04
 
