@@ -3,8 +3,8 @@ title: "Viewing Statistics in Control Panel"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/reporting_control_panel.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Viewing Statistics in Control Panel
@@ -51,4 +51,5 @@ Related Topics
 * [Viewing Information About Job Retries](monitoring_job_retries.md)
 * [Viewing Status of Restore Points in Backup Cache](monitoring_backup_cache.md)
 
+Page updated 2026-08-05
 
