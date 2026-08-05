@@ -3,8 +3,8 @@ title: "Step 7. Select Backup"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/baremetal_backup.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 7. Select Backup
@@ -34,4 +34,5 @@ In the list of backups, Veeam Agent for Microsoft Windows displays only those ba
 
 ![Step 7. Select Backup](images/ep_baremetal_backup.webp "Select Backup")
 
+Page updated 2026-08-05
 
