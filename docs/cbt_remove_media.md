@@ -3,8 +3,8 @@ title: "Removing CBT Driver with Veeam Recovery Media"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/cbt_remove_media.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Removing CBT Driver with Veeam Recovery Media
@@ -29,4 +29,5 @@ To remove the Veeam CBT driver:
 | ![Removing CBT Driver with Veeam Recovery Media](images/icon_note.webp) NOTE |
 | Veeam Agent for Microsoft Windows will remove the Veeam CBT Driver from the Veeam Agent computer. However, a record about the driver will remain in the Microsoft Windows control panel. To remove the record, from the Start menu, select Control Panel > Programs and Features. Then right-click Veeam CBT Driver in the programs list and select Uninstall. |
 
+Page updated 2026-08-05
 
