@@ -3,8 +3,8 @@ title: "Step 1. Launch Volume Level Restore Wizard"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/volume_restore_launch.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 1. Launch Volume Level Restore Wizard
@@ -23,4 +23,5 @@ If Veeam Agent for Microsoft Windows automatically detects backups of your compu
 
 ![Step 1. Launch Volume Level Restore Wizard](images/ep_volume_restore_launch.webp " Start Volume Level Restore Using System Tray")
 
+Page updated 2026-08-05
 
