@@ -3,8 +3,8 @@ title: "Monitoring Backup Cache Activity"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_cache_view_log.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Monitoring Backup Cache Activity
@@ -55,4 +55,5 @@ In the Upload details view, Veeam Agent for Microsoft Windows will provide detai
 
 ![Monitoring Backup Cache Activity](images/backup_cache_log.webp "View Upload Details for Restore Points")
 
+Page updated 2026-08-05
 
