@@ -3,8 +3,8 @@ title: "License Agreements"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/license_agreement.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # License Agreements
@@ -16,4 +16,5 @@ To view the license agreements, click the corresponding links in the installatio
 
 ![License Agreements](images/installation_begin.webp "License Agreements")
 
+Page updated 2026-08-05
 

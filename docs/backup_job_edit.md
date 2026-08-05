@@ -3,8 +3,8 @@ title: "Editing Backup Job Settings"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_job_edit.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Editing Backup Job Settings
@@ -44,4 +44,5 @@ Enabling or disabling encryption does not affect backup files that were created 
 
 If the backup chain contains encrypted and unencrypted backup files, you need to provide a password to restore data from any restore point in this chain. After all encrypted backup files are removed from the backup chain according to retention policy, you will be able to restore data from remaining unencrypted restore points without providing a password.
 
+Page updated 2026-08-05
 

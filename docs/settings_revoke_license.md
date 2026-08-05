@@ -3,8 +3,8 @@ title: "Revoking License"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_revoke_license.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Revoking License
@@ -21,4 +21,5 @@ To revoke a license:
 
 ![Revoking License](images/ep_license_revoke.webp "Revoke License")
 
+Page updated 2026-08-05
 

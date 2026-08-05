@@ -3,8 +3,8 @@ title: "Step 6. Select Restore Point"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/volume_restore_point.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 6. Select Restore Point
@@ -18,4 +18,5 @@ Veeam Agent for Microsoft Windows displays restore points for volume-level backu
 
 ![Step 6. Select Restore Point](images/ep_volume_restore_point.webp "Select Restore Point")
 
+Page updated 2026-08-05
 

@@ -3,8 +3,8 @@ title: "Retention for Database Log Backups"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/sql_backup_retention.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Retention for Database Log Backups
@@ -33,4 +33,5 @@ If you select this retention method, you must make sure that retention policies 
 
 ![Retention for Database Log Backups](images/transaction_log_retention_days.webp "Transaction Logs Retention for a Number of Days")
 
+Page updated 2026-08-05
 

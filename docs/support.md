@@ -3,8 +3,8 @@ title: "Getting Support"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/support.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Getting Support
@@ -25,4 +25,5 @@ To access help and support options in Veeam Agent:
 
 ![Getting Support](images/ep_getting_support.webp "Get Support")
 
+Page updated 2026-08-05
 

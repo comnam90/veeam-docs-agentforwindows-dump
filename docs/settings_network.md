@@ -3,8 +3,8 @@ title: "Restricting Network Connections Usage"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_network.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Restricting Network Connections Usage
@@ -19,4 +19,5 @@ Network usage settings apply to all types of backups: scheduled and ad-hoc. To r
 * [Disable backup over VPN connections](settings_network_vpn.md).
 * [Allow Veeam Agent to use specific Wi-Fi networks only](settings_network_wifi.md).
 
+Page updated 2026-08-05
 

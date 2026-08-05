@@ -3,8 +3,8 @@ title: "Step 7. Map Restored Disks"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/volume_restore_disk_mapping.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 7. Map Restored Disks
@@ -47,4 +47,5 @@ If you want to change disk layout configured by Veeam Agent for Microsoft Window
 | ![Step 7. Map Restored Disks](images/icon_note.webp) NOTE |
 | If you map a backup volume that is larger than the amount of available space on the target disk, Veeam Agent for Microsoft Windows will prompt you to shrink the restored volume. After you agree and click OK, Veeam Agent for Microsoft Windows will prepare to shrink the volume to the size of available disk space. |
 
+Page updated 2026-08-05
 
