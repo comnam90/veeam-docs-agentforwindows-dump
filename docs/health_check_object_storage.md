@@ -3,8 +3,8 @@ title: "Health Check for Object Storage"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/health_check_object_storage.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Health Check for Object Storage
@@ -53,4 +53,5 @@ You can view the health check result in the restore point statistics. If the hea
 | NOTE |
 | Consider the following:  In case of immutable backups, Veeam Agent performs the health check only for valid restore points according to the retention policy. Immutable data associated with removed restore points can still remain in the repository depending on the immutability period, but Veeam Agent will not perform the health check for such data.  For information about backup immutability settings, see [Backup Immutability](backup_immutability.md). |
 
+Page updated 2026-08-06
 
