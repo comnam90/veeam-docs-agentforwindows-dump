@@ -3,8 +3,8 @@ title: "Restoring Disk from Veeam Agent Backup to oVirt KVM"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_restore_ovirt_disk.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Restoring Disk from Veeam Agent Backup to oVirt KVM
@@ -18,8 +18,9 @@ If you restore disks to an oVirt KVM VM, keep in mind that you can use backups o
 
 Restore to oVirt KVM VM
 
-The procedure of restoring disks to an oVirt KVM VM for a Veeam Agent computer practically does not differ from the same procedure for a VM. To learn more, see the [Performing Disk Restore](https://helpcenter.veeam.com/docs/vbrhv/userguide/restore_disks.html?ver=6) section in the Veeam Backup for Oracle Linux Virtualization Manager and Red Hat Virtualization User Guide.
+The procedure of restoring disks to an oVirt KVM VM for a Veeam Agent computer practically does not differ from the same procedure for a VM. To learn more, seethe [Performing Disk Restore](https://helpcenter.veeam.com/docs/vbr/userguide/ovirt_restore_disks.html?ver=13) section in the Veeam Backup & Replication user guide
 
 [![Restore Disk from Veeam Agent Backup to oVirt KVM](images/agent_restore_ovirt_disk.webp)](images/agent_restore_ovirt_disk.webp "Restore Disk from Veeam Agent Backup to oVirt KVM")
 
+Page updated 2026-08-03
 
