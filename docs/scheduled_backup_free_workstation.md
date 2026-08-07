@@ -3,8 +3,8 @@ title: "Scheduling Options in Free and Workstation Editions"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/scheduled_backup_free_workstation.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Scheduling Options in Free and Workstation Editions
@@ -18,4 +18,5 @@ In This Section
 * [Backup on Specific Events](scheduled_backup_events.md)
 * [Automatic Job Retries](scheduled_backup_retry.md)
 
+Page updated 2026-08-06
 
