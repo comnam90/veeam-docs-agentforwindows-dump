@@ -3,8 +3,8 @@ title: "Service Provider Settings"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/baremetal_sp.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Service Provider Settings
@@ -44,4 +44,5 @@ TLS certificate verification is optional. You can use this option to verify self
 
 ![Service Provider Settings](images/ep_baremetal_sp_creds.webp "Specify User Account Settings")
 
+Page updated 2026-08-06
 
