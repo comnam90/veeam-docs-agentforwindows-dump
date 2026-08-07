@@ -3,14 +3,14 @@ title: "Publishing Disks"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_publish.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Publishing Disks
 
 
-You can use the Veeam backup console to publish disks from Veeam Agent backups.
+You can use Veeam Backup & Replication to publish disks from Veeam Agent backups.
 
 |  |
 | --- |
@@ -23,4 +23,5 @@ For Microsoft Windows-based Veeam Agent computers, disk publishing uses the iSCS
 
 To learn more, see the [Disk Publishing](https://helpcenter.veeam.com/docs/vbr/userguide/data_integration_api.html?ver=13) section in the Veeam Backup & Replication User Guide.
 
+Page updated 2026-07-29
 
