@@ -3,8 +3,8 @@ title: "Step 8. Specify Advanced Backup Settings"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_job_advanced.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 8. Specify Advanced Backup Settings
@@ -26,4 +26,5 @@ You can access the Advanced Settings window from the following steps of the New 
 * [Backup Repository](backup_job_vbr.md#repo) — if you have selected the Veeam backup repository option at the [Destination](backup_job_target.md) step of the wizard.
 * [Backup Resources](backup_job_sp_settings.md#repo) — if you have selected the Veeam Cloud Connect repository option at the [Destination](backup_job_target.md) step of the wizard.
 
+Page updated 2026-08-06
 

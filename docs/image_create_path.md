@@ -3,8 +3,8 @@ title: "Step 3. Specify Path to ISO"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/image_create_path.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 3. Specify Path to ISO
@@ -27,4 +27,5 @@ To view the entered password, click and hold the eye icon on the right of the Pa
 
 ![Step 3. Specify Path to ISO](images/ep_recoveryimage_isopath.webp "Specify Path to ISO")
 
+Page updated 2026-08-06
 

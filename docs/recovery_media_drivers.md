@@ -3,8 +3,8 @@ title: "Drivers in Veeam Recovery Media"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/recovery_media_drivers.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Drivers in Veeam Recovery Media
@@ -34,4 +34,5 @@ You can include the following drivers in the Veeam Recovery Media:
 | ![Drivers in Veeam Recovery Media](images/icon_tip.webp) TIP |
 | If you do not include some drivers in the Veeam Recovery Media, you can load them from the computer drive when you perform bare metal recovery. To learn more, see [Restoring from Veeam Recovery Media](image_boot.md). |
 
+Page updated 2026-08-06
 

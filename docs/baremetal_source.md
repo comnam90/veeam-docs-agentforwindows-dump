@@ -3,8 +3,8 @@ title: "Step 4. Specify Backup File Location"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/baremetal_source.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 4. Specify Backup File Location
@@ -43,4 +43,5 @@ To install drivers that were not included in the Veeam Recovery Media:
 
 ![Step 4. Specify Backup File Location](images/load_driver.webp "Install Drivers for Remote Storage Devices")
 
+Page updated 2026-08-06
 

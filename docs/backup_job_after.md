@@ -3,8 +3,8 @@ title: "What You Do Next"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_job_after.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # What You Do Next
@@ -23,4 +23,5 @@ If some of your data gets lost or corrupted, you can do the following:
 * [Recover all computer volumes or specific volumes from the backup](volume_restore.md)
 * [Recover individual files and folders from the backup](files_restore.md)
 
+Page updated 2026-08-06
 
