@@ -3,8 +3,8 @@ title: "Step 6. Select Restore Point"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/files_restore_point.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Step 6. Select Restore Point
@@ -16,4 +16,5 @@ By default, Veeam Agent for Microsoft Windows uses the latest restore point. How
 
 ![Step 6. Select Restore Point](images/ep_flr_point.webp "Select Restore Point")
 
+Page updated 2026-08-06
 
