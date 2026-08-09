@@ -3,8 +3,8 @@ title: "Creating Backup Jobs"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_job_create.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Creating Backup Jobs
@@ -32,4 +32,5 @@ Before configuring a backup job, [check prerequisites](backup_job_before.md). Th
 12. [Review backup job settings](backup_job_review.md).
 13. [Perform finalizing actions](backup_job_after.md).
 
+Page updated 2026-08-06
 
