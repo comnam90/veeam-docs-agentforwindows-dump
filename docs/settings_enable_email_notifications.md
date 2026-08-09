@@ -3,8 +3,8 @@ title: "Enabling Email Notifications"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/settings_enable_email_notifications.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Enabling Email Notifications
@@ -29,4 +29,5 @@ Disabling Email Notifications
 
 To disable email notifications, clear the Enable email notifications check box in the Settings tab of the Control Panel. Current email notifications configuration will remain saved in the Veeam Agent database.
 
+Page updated 2026-08-06
 
