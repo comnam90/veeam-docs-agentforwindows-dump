@@ -3,8 +3,8 @@ title: "Health Check for Backup Files"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_health_check.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Health Check for Backup Files
@@ -54,4 +54,5 @@ Related Topics
 
 [Creating Backup Jobs](backup_job_create.md)
 
+Page updated 2026-08-06
 
