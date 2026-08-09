@@ -3,8 +3,8 @@ title: "Ports"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/ports.html"
-last_updated: "6/4/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Ports
@@ -27,7 +27,7 @@ Communication with Veeam Backup Server
 
 | From | To | Protocol | Port | Notes |
 | Veeam Agent computer | Veeam backup server | TCP | 10005 | Port 10005 is the default port used by Veeam Agent for Microsoft Windows for communication with the Veeam backup server. Port 10005 is also used by Veeam Agent for direct connection to the Veeam backup server using a recovery token during bare metal restore.  Data between the Veeam Agent computer and backup repositories is transferred directly, bypassing Veeam backup servers. |
-| TCP | 443 | Port used by Veeam Agent to obtain authentication tokens from the Veeam Backup Identity Service. |
+| TCP | 443 | Default port used by Veeam Agent to obtain authentication tokens from the Veeam Backup Identity Service. This port can be changed in Veeam Backup & Replication. |
 | Veeam backup server | Veeam Agent computer | TCP | 135, 445, 6160,  6162, 2500 to 3300, 3260 | Ports used by Veeam Backup & Replication for file-level restore and disk publishing. |
 
 Communication with Veeam Backup Repositories
@@ -37,9 +37,9 @@ The following table describes network ports that must be opened to ensure proper
 Communication with Veeam Backup Repositories
 
 | From | To | Protocol | Port | Notes |
-| Veeam Agent computer | Veeam backup repository | TCP | 6162, 2500 to 3300 | Default port used by Veeam Data Mover Service.  Note: The port range 2500 to 3300 is optional. Only if port 6162 is unavailable, Veeam Plug-In uses the port range 2500 to 3300 for failover. |
+| Veeam Agent computer | Veeam backup repository | TCP | 6162, 2500 to 3300 | Default port used by Veeam Data Mover Service.  Note: The port range 2500 to 3300 is optional. Only if port 6162 is unavailable, Veeam Agent uses the port range 2500 to 3300 for failover. |
 | Gateway server | TCP UDP | 137 to 139,  445 | If an SMB (CIFS) share is used as a backup repository and a Microsoft Windows server is selected as a gateway server for this CIFS share, these ports must be opened on the gateway Microsoft Windows server.  Ports 137 to 139 are used by backup infrastructure components to communicate using NetBIOS. |
-| TCP | 6162, 2500 to 3300 | Default port used by Veeam Data Mover Service.  Note: The port range 2500 to 3300 is optional. Only if port 6162 is unavailable, Veeam Plug-In uses the port range 2500 to 3300 for failover. |
+| TCP | 6162, 2500 to 3300 | Default port used by Veeam Data Mover Service.  Note: The port range 2500 to 3300 is optional. Only if port 6162 is unavailable, Veeam Agent uses the port range 2500 to 3300 for failover. |
 
 Communication with Veeam Cloud Connect Repositories
 
@@ -48,7 +48,7 @@ The following table describes network ports that must be opened to ensure proper
 Communication with Veeam Cloud Connect Repositories
 
 | From | To | Protocol | Port | Notes |
-| Veeam Agent computer | Cloud gateway | TCP | 6180+ | Port on the cloud gateway used to transport Veeam Agent data to the Veeam Cloud Connect repository. |
+| Veeam Agent computer | Cloud gateway | TCP | 6180 | Default port on the cloud gateway used to transport Veeam Agent data to the Veeam Cloud Connect repository. |
 | Certificate revocation lists | TCP | 80 or 443 (most popular) | Veeam Agent computer needs access to CRLs (Certificate Revocation Lists) of the CA (Certification Authority) who issued a certificate to the Veeam Cloud Connect service provider.  Generally, information about CRL locations can be found on the CA website. |
 
 Communication with Shared Folder Targets
@@ -97,4 +97,5 @@ Communication Between Veeam Agent Components
 | Protocol | Port | Notes |
 | TCP | 6183, 2500 to 3500 | Ports used locally on the Veeam Agent computer for communication between Veeam Agent components and Veeam Agent for Microsoft Windows Service. |
 
+Page updated 2026-08-04
 
