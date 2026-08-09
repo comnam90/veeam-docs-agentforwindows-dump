@@ -3,8 +3,8 @@ title: "Installation and Configuration"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/installation.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Installation and Configuration
@@ -23,4 +23,5 @@ In This Section
 * [Uninstalling Veeam Agent for Microsoft Windows](uninstallation_process.md)
 * [What You Do Next](installaton_after.md)
 
+Page updated 2026-08-06
 

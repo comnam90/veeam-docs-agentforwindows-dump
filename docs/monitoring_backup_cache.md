@@ -3,8 +3,8 @@ title: "Viewing Status of Restore Points in Backup Cache"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/monitoring_backup_cache.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Viewing Status of Restore Points in Backup Cache
@@ -29,4 +29,5 @@ Viewing Status of Restore Points in Backup Cache
 
 ![Viewing Status of Restore Points in Backup Cache](images/ep_reporting_cache.webp "Statistics in Control Panel")
 
+Page updated 2026-08-06
 

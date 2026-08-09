@@ -3,8 +3,8 @@ title: "Deleting Restore Points from Backup Cache"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/backup_cache_purge.html"
-last_updated: "6/19/2026"
-product_version: "13.0.3.1220"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Deleting Restore Points from Backup Cache
@@ -35,4 +35,5 @@ To delete restore points from the backup cache:
 
 ![Deleting Restore Points from Backup Cache](images/backup_cache_purge.webp "Delete Restore Points from Backup Cache")
 
+Page updated 2026-08-06
 

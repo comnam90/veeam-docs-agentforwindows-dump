@@ -3,8 +3,8 @@ title: "Restoring Veeam Agent Backup to oVirt KVM VM"
 product: "agentforwindows"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/agentforwindows/userguide/integration_restore_ovirt.html"
-last_updated: "4/15/2026"
-product_version: "13.0.2.1102"
+last_updated: "2026"
+product_version: "13.1.0.544"
 ---
 
 # Restoring Veeam Agent Backup to oVirt KVM VM
@@ -18,8 +18,9 @@ If you restore a Veeam Agent computer to an oVirt KVM VM, keep in mind that you 
 
 Restore to oVirt KVM VM
 
-The procedure of restore to an oVirt KVM VM for a Veeam Agent computer practically does not differ from the same procedure for a VM. To learn more, see the [Performing VM Restore](https://helpcenter.veeam.com/docs/vbrhv/userguide/restore_to_rhv.html?ver=6) section in the Veeam Backup for Oracle Linux Virtualization Manager and Red Hat Virtualization User Guide.
+The procedure of restore to an oVirt KVM VM for a Veeam Agent computer practically does not differ from the same procedure for a VM. To learn more, see the [Performing VM Restore](https://helpcenter.veeam.com/docs/vbr/userguide/ovirt_restore_to_rhv.html?ver=13) section in the Veeam Backup & Replication user guide
 
 [![Restore Veeam Agent Backup to oVirt KVM](images/agent_restore_ovirt.webp)](images/agent_restore_ovirt.webp "Restore Veeam Agent Backup to oVirt KVM")
 
+Page updated 2026-08-03
 
